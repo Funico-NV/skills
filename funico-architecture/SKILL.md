@@ -1,5 +1,5 @@
 ---
-name: funico-archtecture
+name: funico-architecture
 description: Apply the Swift architecture and naming conventions from NVMNovem/skills to Funico application code. Use when structuring, writing, refactoring, or reviewing Swift application code for Funico.
 ---
 
