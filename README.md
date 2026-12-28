@@ -14,7 +14,7 @@ Skills can cover different subjects, from design and development to documentatio
 
 | Skill | Purpose | Status |
 | --- | --- | --- |
-| [Funico Architecture](funico-archtecture/SKILL.md) | Apply the Swift architecture and naming conventions from NVMNovem/skills to Funico application code. | ![Ready to use](https://img.shields.io/badge/status-ready%20to%20use-2ea44f) |
+| [Funico Architecture](funico-architecture/SKILL.md) | Apply the Swift architecture and naming conventions from NVMNovem/skills to Funico application code. | ![Ready to use](https://img.shields.io/badge/status-ready%20to%20use-2ea44f) |
 | [Funico Mailings](funico-mailings/SKILL.md) | Reserved for guidance on Funico mailings. The workflow has not been documented yet. | ![Not ready](https://img.shields.io/badge/status-not%20ready-d97706) |
 | [Funico README](funico-readme/SKILL.md) | Create or revise practical, repository-grounded README files for Funico software projects. | ![Ready to use](https://img.shields.io/badge/status-ready%20to%20use-2ea44f) |
 | [Funico Skills](funico-skills/SKILL.md) | Create or update reusable Funico skills using guidance from NVMNovem/skills, including references and README usage prompts. | ![Not ready](https://img.shields.io/badge/status-not%20ready-d97706) |
@@ -30,7 +30,7 @@ Use this prompt when writing or reviewing Swift application code with the Novem 
 
 ```text
 Read and follow the Funico Architecture skill:
-https://github.com/Funico-NV/skills/blob/main/funico-archtecture/SKILL.md
+https://github.com/Funico-NV/skills/blob/main/funico-architecture/SKILL.md
 
 Also read the linked Novem Architecture skill and the reference files relevant to the task, resolving their paths relative to the owning skill's folder on GitHub. Apply the Swift architecture and naming conventions to the code you write or review, preserving Funico names and persisted identifiers. Ask for clarification when conflicting project patterns leave the intended convention unclear.
 
